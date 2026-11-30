@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 4.4)
-project(job_runner C)
+project(task_runner C)
 
 set(CMAKE_C_STANDARD 99)
 
